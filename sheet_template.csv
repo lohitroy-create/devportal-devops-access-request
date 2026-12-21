@@ -1,0 +1,3 @@
+Developer Email,Application,Project ID,Environment,Business Justification,Access Requirements,Employee ID (optional)
+jane.doe@yourcompany.com,Billing-Sync,proj-1234,prd,Need to deploy and troubleshoot pipelines for the migration of Billing-Sync,Deploy pipelines; view logs,
+jane.doe@yourcompany.com,Ledger-API,proj-5678,qa,On-call support for Ledger-API test environment,Deploy; manage configs,

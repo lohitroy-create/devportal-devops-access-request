@@ -1,0 +1,28 @@
+# Copy to config.yaml and fill in. Contains NO credentials or personal data.
+# Anything left blank is asked for once at run time.
+
+devportal:
+  url: ""                    # e.g. https://<your-devportal-host>/
+  role_name: "DevOps"        # exact role label shown in the portal
+  members_url_template: ""   # e.g. <devportal-url>/app/dp/project/{project_id}/members (duplicate check + 'Join as <role>' entry point)
+
+spreadsheet:
+  url: ""                    # Google Sheets (or Smartsheet) link
+  tab: ""                    # tab/sheet name; blank = first tab
+  header_row: 1
+  user_match_by: "email"     # email | employee_id | name
+  user_match_column: "Developer Email"
+  column_map:                # left = field used by skill, right = header text in your sheet
+    # required
+    application_name: "Application"
+    project_id: "Project ID"
+    # optional: leave "" if your sheet has no such column
+    project_url: "DevPortal Project URL"
+    environment: ""
+    business_justification: ""
+    access_requirements: ""
+    employee_id: ""
+
+status_note:
+  destination: "local_file"  # google_doc | claude_doc | confluence | local_file
+  location: ""               # Drive folder URL / Confluence space key / local folder path
